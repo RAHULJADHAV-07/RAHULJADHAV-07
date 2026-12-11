@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="590" height="420" viewBox="0 0 590 420" role="img" aria-label="StockEst: Gamified stock-market learning. Paper-trading simulator. GPT-powered stock assistant. Multi-language support. Market data via Upstox API. Built with React, Node.js, MongoDB, GPT.">
+<title>StockEst: Gamified stock-market learning. Paper-trading simulator. GPT-powered stock assistant. Multi-language support. Market data via Upstox API. Built with React, Node.js, MongoDB, GPT.</title>
+<defs>
+<linearGradient id="bd" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#00F7FF" stop-opacity=".85"/>
+  <stop offset=".45" stop-color="#30363D"/>
+  <stop offset=".55" stop-color="#30363D"/>
+  <stop offset="1" stop-color="#7B2FF7" stop-opacity=".85"/>
+  <animateTransform attributeName="gradientTransform" type="rotate"
+    values="0 .5 .5;360 .5 .5" dur="10s" repeatCount="indefinite"/>
+</linearGradient>
+<linearGradient id="brand" x1="0" y1="0" x2="1" y2="0">
+  <stop offset="0" stop-color="#00F7FF"/><stop offset="1" stop-color="#A371F7"/>
+</linearGradient>
+<linearGradient id="line" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="1200" y2="0">
+  <stop offset="0" stop-color="#00F7FF"/><stop offset="1" stop-color="#A371F7"/>
+</linearGradient>
+<filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+  <feGaussianBlur stdDeviation="4" result="b"/>
+  <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+</filter>
+<radialGradient id="gl"><stop offset="0" stop-color="#A371F7" stop-opacity=".22"/>
+  <stop offset="1" stop-color="#A371F7" stop-opacity="0"/></radialGradient>
+<pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+  <path d="M28 0H0V28" fill="none" stroke="#fff" stroke-opacity=".04"/></pattern></defs>
+<style>
+.m{font-family:'JetBrains Mono','Fira Code','SFMono-Regular',Menlo,Consolas,'DejaVu Sans Mono','Liberation Mono',monospace} .s{font-family:'Segoe UI',Inter,-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,'DejaVu Sans',sans-serif}
+@keyframes in{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+@keyframes type{to{fill-opacity:1}}
+@keyframes blink{0%,49%{fill-opacity:1}50%,100%{fill-opacity:0}}
+@keyframes draw{to{stroke-dashoffset:0}}
+@keyframes pulse{0%{opacity:.9;transform:scale(1)}100%{opacity:0;transform:scale(3)}}
+@keyframes drift{50%{transform:translate(40px,-24px)}}
+@keyframes drift2{50%{transform:translate(-50px,24px)}}
+.in{opacity:0;animation:in .7s cubic-bezier(.2,.7,.2,1) forwards}
+.fade{opacity:0;animation:fade .6s ease-out forwards}
+.pulse{transform-box:fill-box;transform-origin:center;animation:pulse 2s ease-out infinite}
+</style>
+<clipPath id="card"><rect width="590" height="420" rx="16"/></clipPath><g clip-path="url(#card)"><rect width="590" height="420" fill="#0D1117"/><rect width="590" height="420" fill="url(#grid)"/><circle cx="470" cy="80" r="260" fill="url(#gl)"/><rect x="360" y="36" width="200" height="110" rx="10" fill="#161B22" stroke="#30363D"/><g class="in" style="animation-delay:0.40s"><line x1="387" y1="80" x2="387" y2="120" stroke="#3FB950"/><rect x="382" y="90" width="10" height="30" rx="1.5" fill="#3FB950"/></g><g class="in" style="animation-delay:0.52s"><line x1="412" y1="90" x2="412" y2="135" stroke="#3FB950"/><rect x="407" y="98" width="10" height="14" rx="1.5" fill="#3FB950"/></g><g class="in" style="animation-delay:0.64s"><line x1="437" y1="74" x2="437" y2="118" stroke="#3FB950"/><rect x="432" y="80" width="10" height="22" rx="1.5" fill="#3FB950"/></g><g class="in" style="animation-delay:0.76s"><line x1="462" y1="86" x2="462" y2="126" stroke="#F85149"/><rect x="457" y="94" width="10" height="16" rx="1.5" fill="#F85149"/></g><g class="in" style="animation-delay:0.88s"><line x1="487" y1="68" x2="487" y2="104" stroke="#3FB950"/><rect x="482" y="78" width="10" height="8" rx="1.5" fill="#3FB950"/></g><g class="in" style="animation-delay:1.00s"><line x1="512" y1="64" x2="512" y2="100" stroke="#F85149"/><rect x="507" y="74" width="10" height="12" rx="1.5" fill="#F85149"/></g><g class="in" style="animation-delay:1.12s"><line x1="537" y1="54" x2="537" y2="88" stroke="#3FB950"/><rect x="532" y="60" width="10" height="8" rx="1.5" fill="#3FB950"/></g><text x="374" y="140" class="m fade" font-size="11" fill="#3FB950" style="animation-delay:1.40s">▲ paper portfolio</text><g class="in" style="animation-delay:0.10s"><rect x="40" y="35" width="110" height="26" rx="13" fill="#A371F7" fill-opacity=".12" stroke="#A371F7" stroke-opacity=".6"/><text x="53" y="53" class="m" font-size="12" font-weight="700" letter-spacing="1" fill="#A371F7">AI-POWERED</text></g><text x="38" y="122" class="s in" font-size="46" font-weight="800" fill="#F0F6FC" style="animation-delay:0.25s">StockEst</text><text x="40" y="158" class="s in" font-size="18" fill="#8B949E" style="animation-delay:0.35s">Gamified stock-market learning</text><text x="40" y="204" class="s in" font-size="17.5" fill="#C9D1D9" style="animation-delay:0.50s"><tspan fill="#A371F7" font-weight="700">▸ </tspan>Paper-trading simulator</text><text x="40" y="235" class="s in" font-size="17.5" fill="#C9D1D9" style="animation-delay:0.60s"><tspan fill="#A371F7" font-weight="700">▸ </tspan>GPT-powered stock assistant</text><text x="40" y="266" class="s in" font-size="17.5" fill="#C9D1D9" style="animation-delay:0.70s"><tspan fill="#A371F7" font-weight="700">▸ </tspan>Multi-language support</text><text x="40" y="297" class="s in" font-size="17.5" fill="#C9D1D9" style="animation-delay:0.80s"><tspan fill="#A371F7" font-weight="700">▸ </tspan>Market data via Upstox API</text><g class="fade" style="animation-delay:0.90s"><rect x="40" y="340" width="61" height="26" rx="13" fill="#161B22" stroke="#30363D"/><text x="51" y="358" class="m" font-size="13" fill="#C9D1D9">React</text></g><g class="fade" style="animation-delay:0.98s"><rect x="109.0" y="340" width="77" height="26" rx="13" fill="#161B22" stroke="#30363D"/><text x="120.0" y="358" class="m" font-size="13" fill="#C9D1D9">Node.js</text></g><g class="fade" style="animation-delay:1.06s"><rect x="193.6" y="340" width="77" height="26" rx="13" fill="#161B22" stroke="#30363D"/><text x="204.6" y="358" class="m" font-size="13" fill="#C9D1D9">MongoDB</text></g><g class="fade" style="animation-delay:1.14s"><rect x="278.2" y="340" width="45" height="26" rx="13" fill="#161B22" stroke="#30363D"/><text x="289.2" y="358" class="m" font-size="13" fill="#C9D1D9">GPT</text></g><text x="40" y="398" class="m fade" font-size="14" font-weight="700" fill="#A371F7" style="animation-delay:1.30s">→ source on GitHub</text></g><rect x=".75" y=".75" width="588.5" height="418.5" rx="16" fill="none" stroke="url(#bd)" stroke-width="1.5"/>
+</svg>

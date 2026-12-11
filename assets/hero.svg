@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" role="img" aria-label="Rahul Jadhav, Software Developer">
+<title>Rahul Jadhav, Software Developer</title>
+<defs>
+<linearGradient id="name" x1="0" y1="0" x2="1" y2="0" spreadMethod="reflect">
+  <stop offset="0" stop-color="#00F7FF"/><stop offset=".5" stop-color="#7DD3FC"/>
+  <stop offset="1" stop-color="#A371F7"/>
+  <animateTransform attributeName="gradientTransform" type="translate"
+    values="0 0;1 0;0 0" dur="8s" repeatCount="indefinite"/>
+</linearGradient>
+<radialGradient id="gc"><stop offset="0" stop-color="#00F7FF" stop-opacity=".28"/>
+  <stop offset="1" stop-color="#00F7FF" stop-opacity="0"/></radialGradient>
+<radialGradient id="gv"><stop offset="0" stop-color="#7B2FF7" stop-opacity=".38"/>
+  <stop offset="1" stop-color="#7B2FF7" stop-opacity="0"/></radialGradient>
+<pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse">
+  <circle cx="2" cy="2" r="1.1" fill="#fff" fill-opacity=".07"/></pattern>
+<linearGradient id="bd" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#00F7FF" stop-opacity=".85"/>
+  <stop offset=".45" stop-color="#30363D"/>
+  <stop offset=".55" stop-color="#30363D"/>
+  <stop offset="1" stop-color="#7B2FF7" stop-opacity=".85"/>
+  <animateTransform attributeName="gradientTransform" type="rotate"
+    values="0 .5 .5;360 .5 .5" dur="10s" repeatCount="indefinite"/>
+</linearGradient>
+<linearGradient id="brand" x1="0" y1="0" x2="1" y2="0">
+  <stop offset="0" stop-color="#00F7FF"/><stop offset="1" stop-color="#A371F7"/>
+</linearGradient>
+<linearGradient id="line" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="1200" y2="0">
+  <stop offset="0" stop-color="#00F7FF"/><stop offset="1" stop-color="#A371F7"/>
+</linearGradient>
+<filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+  <feGaussianBlur stdDeviation="4" result="b"/>
+  <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+</filter></defs>
+<style>
+.m{font-family:'JetBrains Mono','Fira Code','SFMono-Regular',Menlo,Consolas,'DejaVu Sans Mono','Liberation Mono',monospace} .s{font-family:'Segoe UI',Inter,-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,'DejaVu Sans',sans-serif}
+@keyframes in{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+@keyframes type{to{fill-opacity:1}}
+@keyframes blink{0%,49%{fill-opacity:1}50%,100%{fill-opacity:0}}
+@keyframes draw{to{stroke-dashoffset:0}}
+@keyframes pulse{0%{opacity:.9;transform:scale(1)}100%{opacity:0;transform:scale(3)}}
+@keyframes drift{50%{transform:translate(40px,-24px)}}
+@keyframes drift2{50%{transform:translate(-50px,24px)}}
+.in{opacity:0;animation:in .7s cubic-bezier(.2,.7,.2,1) forwards}
+.fade{opacity:0;animation:fade .6s ease-out forwards}
+.pulse{transform-box:fill-box;transform-origin:center;animation:pulse 2s ease-out infinite}
+.ch{fill-opacity:0;animation:type .01s linear forwards}.cur{fill:#00F7FF;fill-opacity:0;animation:blink 1s step-end infinite}</style>
+<clipPath id="card"><rect width="1200" height="400" rx="16"/></clipPath><g clip-path="url(#card)"><rect width="1200" height="400" fill="#0D1117"/>
+<rect width="1200" height="400" fill="url(#dots)"/>
+<circle cx="170" cy="70" r="300" fill="url(#gc)" style="animation:drift 14s ease-in-out infinite"/>
+<circle cx="1080" cy="380" r="340" fill="url(#gv)" style="animation:drift2 16s ease-in-out infinite"/>
+<g transform="translate(28 30)">
+  <circle r="6" fill="#FF5F56"/><circle cx="20" r="6" fill="#FFBD2E"/><circle cx="40" r="6" fill="#27C93F"/>
+  <text x="64" y="5" class="m" font-size="13" fill="#8B949E">rahul@github: ~</text>
+</g>
+<text x="80" y="128" class="m in" font-size="20" fill="#00F7FF" style="animation-delay:0.20s">$ whoami</text>
+<text x="74" y="218" class="s in" font-size="80" font-weight="800" letter-spacing="-1.5"
+  fill="url(#name)" style="animation-delay:0.50s">Rahul Jadhav</text>
+<g class="in" style="animation-delay:0.90s">
+  <rect x="80" y="246" width="4" height="30" rx="2" fill="url(#brand)"/>
+  <text x="100" y="270" class="m" font-size="26" font-weight="600" fill="#F0F6FC">Software Developer</text>
+</g>
+<text x="80" y="336" class="m" font-size="19" fill="#C9D1D9" xml:space="preserve"><tspan class="ch" fill="#A371F7" style="animation-delay:1.90s">&gt; </tspan><tspan class="ch" style="animation-delay:2.00s">B</tspan><tspan class="ch" style="animation-delay:2.04s">u</tspan><tspan class="ch" style="animation-delay:2.09s">i</tspan><tspan class="ch" style="animation-delay:2.13s">l</tspan><tspan class="ch" style="animation-delay:2.18s">d</tspan><tspan class="ch" style="animation-delay:2.23s">i</tspan><tspan class="ch" style="animation-delay:2.27s">n</tspan><tspan class="ch" style="animation-delay:2.31s">g</tspan><tspan class="ch" style="animation-delay:2.36s"> </tspan><tspan class="ch" style="animation-delay:2.40s">p</tspan><tspan class="ch" style="animation-delay:2.45s">r</tspan><tspan class="ch" style="animation-delay:2.50s">o</tspan><tspan class="ch" style="animation-delay:2.54s">d</tspan><tspan class="ch" style="animation-delay:2.58s">u</tspan><tspan class="ch" style="animation-delay:2.63s">c</tspan><tspan class="ch" style="animation-delay:2.67s">t</tspan><tspan class="ch" style="animation-delay:2.72s">i</tspan><tspan class="ch" style="animation-delay:2.77s">o</tspan><tspan class="ch" style="animation-delay:2.81s">n</tspan><tspan class="ch" style="animation-delay:2.85s"> </tspan><tspan class="ch" style="animation-delay:2.90s">s</tspan><tspan class="ch" style="animation-delay:2.94s">o</tspan><tspan class="ch" style="animation-delay:2.99s">f</tspan><tspan class="ch" style="animation-delay:3.04s">t</tspan><tspan class="ch" style="animation-delay:3.08s">w</tspan><tspan class="ch" style="animation-delay:3.12s">a</tspan><tspan class="ch" style="animation-delay:3.17s">r</tspan><tspan class="ch" style="animation-delay:3.21s">e</tspan><tspan class="ch" style="animation-delay:3.26s">,</tspan><tspan class="ch" style="animation-delay:3.30s"> </tspan><tspan class="ch" style="animation-delay:3.35s">e</tspan><tspan class="ch" style="animation-delay:3.40s">n</tspan><tspan class="ch" style="animation-delay:3.44s">d</tspan><tspan class="ch" style="animation-delay:3.48s"> </tspan><tspan class="ch" style="animation-delay:3.53s">t</tspan><tspan class="ch" style="animation-delay:3.58s">o</tspan><tspan class="ch" style="animation-delay:3.62s"> </tspan><tspan class="ch" style="animation-delay:3.67s">e</tspan><tspan class="ch" style="animation-delay:3.71s">n</tspan><tspan class="ch" style="animation-delay:3.75s">d</tspan><tspan class="ch" style="animation-delay:3.80s">.</tspan><tspan class="cur" style="animation-delay:3.84s">█</tspan></text>
+
+<g class="fade" style="animation-delay:0.60s">
+  <circle cx="985" cy="205" r="160" fill="none" stroke="#00F7FF" stroke-opacity=".14"/>
+  <circle cx="985" cy="205" r="118" fill="none" stroke="#30363D" stroke-dasharray="4 8"/>
+  <circle cx="985" cy="205" r="78" fill="none" stroke="#7B2FF7" stroke-opacity=".45"/>
+  <g><animateTransform attributeName="transform" type="rotate" from="20 985 205" to="380 985 205" dur="22s" repeatCount="indefinite"/><circle cx="1145" cy="205" r="6" fill="#00F7FF" filter="url(#glow)"/></g>
+  <g><animateTransform attributeName="transform" type="rotate" from="200 985 205" to="-160 985 205" dur="14s" repeatCount="indefinite"/><circle cx="1103" cy="205" r="5" fill="#A371F7" filter="url(#glow)"/></g>
+  <g><animateTransform attributeName="transform" type="rotate" from="90 985 205" to="450 985 205" dur="9s" repeatCount="indefinite"/><circle cx="1063" cy="205" r="3.5" fill="#F0F6FC" filter="url(#glow)"/></g>
+  <rect x="939" y="159" width="92" height="92" rx="22" fill="#161B22" stroke="url(#brand)" stroke-width="2"/>
+  <text x="985" y="217" text-anchor="middle" class="m" font-size="32" font-weight="700" fill="url(#brand)">&lt;/&gt;</text>
+</g>
+<text x="835" y="87" class="m fade" font-size="14" fill="#8B949E" style="animation-delay:1.40s">React</text><text x="1103" y="79" class="m fade" font-size="14" fill="#8B949E" style="animation-delay:1.55s">Node.js</text><text x="807" y="333" class="m fade" font-size="14" fill="#8B949E" style="animation-delay:1.70s">Python</text><text x="1097" y="341" class="m fade" font-size="14" fill="#8B949E" style="animation-delay:1.85s">MongoDB</text></g><rect x=".75" y=".75" width="1198.5" height="398.5" rx="16" fill="none" stroke="url(#bd)" stroke-width="1.5"/>
+</svg>
