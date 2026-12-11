@@ -12,6 +12,9 @@
 <linearGradient id="brand" x1="0" y1="0" x2="1" y2="0">
   <stop offset="0" stop-color="#00F7FF"/><stop offset="1" stop-color="#A371F7"/>
 </linearGradient>
+<linearGradient id="line" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="1200" y2="0">
+  <stop offset="0" stop-color="#00F7FF"/><stop offset="1" stop-color="#A371F7"/>
+</linearGradient>
 <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
   <feGaussianBlur stdDeviation="4" result="b"/>
   <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
