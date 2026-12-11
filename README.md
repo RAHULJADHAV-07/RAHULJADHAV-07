@@ -1,11 +1,11 @@
 <!-- ═══════════════════════════ HEADER ═══════════════════════════ -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F7FF,100:7B2FF7&height=220&section=header&text=Rahul%20Jadhav&fontSize=64&fontColor=ffffff&fontAlignY=36&desc=Full%20Stack%20Developer%20%E2%80%A2%20MERN%20%E2%80%A2%20Python&descSize=20&descAlignY=58&animation=fadeIn" width="100%" alt="Rahul Jadhav"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F7FF,100:7B2FF7&height=220&section=header&text=Rahul%20Jadhav&fontSize=64&fontColor=ffffff&fontAlignY=36&desc=Software%20Developer&descSize=20&descAlignY=58&animation=fadeIn" width="100%" alt="Rahul Jadhav"/>
 </p>
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00F7FF&center=true&vCenter=true&width=640&lines=Software+Developer+%40+Samraj+Music+Rights;Co-founder+%40+AVITA+TECHNOLOGIES;YATRI+Hackathon+2025+Winner;React+%E2%80%A2+Node.js+%E2%80%A2+MongoDB+%E2%80%A2+Python;I+build+software+that+ships." alt="Typing SVG"/>
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00F7FF&center=true&vCenter=true&width=640&lines=Software+Developer+%40+Samraj+Music+Rights;Founder+%40+AVITA+TECHNOLOGIES;YATRI+Hackathon+2025+Winner;React+%E2%80%A2+Node.js+%E2%80%A2+MongoDB+%E2%80%A2+Python;I+build+software+that+ships." alt="Typing SVG"/>
   </a>
 </p>
 
@@ -28,7 +28,7 @@
 ```javascript
 const rahul = {
   role:        "Software Developer @ Samraj Music Rights Management",
-  alsoBuilding: "AVITA TECHNOLOGIES (co-founder)",
+  founder:     "AVITA TECHNOLOGIES",
   education:   "B.E. Information Technology",
   achievement: "🏆 Winner, YATRI Smart Mobility Hackathon 2025",
 
@@ -61,7 +61,7 @@ const rahul = {
     <td align="center"><b>Databases</b></td>
     <td>
       <img src="https://skillicons.dev/icons?i=mongodb,postgres,mysql,sqlite&theme=dark" alt="Databases"/>
-      &nbsp;<img src="https://img.shields.io/badge/Neon-00E599?style=flat-square&logo=neon&logoColor=black" alt="Neon"/>
+      &nbsp;<img src="https://img.shields.io/badge/Neon-0D1117?style=flat-square&logo=neon&logoColor=00E599" alt="Neon"/>
     </td>
   </tr>
   <tr>
@@ -83,7 +83,7 @@ const rahul = {
 ## 💼 Experience
 
 ### 🎵 Software Developer · Samraj Music Rights Management
-![Apr 2026 – Present](https://img.shields.io/badge/Apr_2026_–_Present-00F7FF?style=flat-square&labelColor=0D1117)
+![Apr 2026 – Present](https://img.shields.io/badge/Apr_2026_–_Present-0E7490?style=flat-square&labelColor=0D1117)
 
 I build and maintain the company's full-stack business applications, from frontend and REST APIs through database design, auth/RBAC, testing and deployment.
 
@@ -116,8 +116,8 @@ I build and maintain the company's full-stack business applications, from fronte
 - Built full-stack web apps with **React, Node.js, Express and MongoDB**.
 - Built REST APIs, worked on databases and frontend, and took features from development through testing to deployment.
 
-### 🏢 Co-founder · [AVITA TECHNOLOGIES](https://avitatechnologies.com)
-![Ongoing](https://img.shields.io/badge/Ongoing-FFD700?style=flat-square&labelColor=0D1117)
+### 🏢 Founder · [AVITA TECHNOLOGIES](https://avitatechnologies.com)
+![Ongoing](https://img.shields.io/badge/Ongoing-B45309?style=flat-square&labelColor=0D1117)
 
 Building websites and mobile apps for clients, plus ongoing maintenance and technical support.
 
@@ -130,7 +130,7 @@ Building websites and mobile apps for clients, plus ongoing maintenance and tech
     <td width="33%" valign="top">
       <h3 align="center">🥇 YATRI</h3>
       <p align="center"><i>Smart mobility & journey planning</i></p>
-      <p align="center"><img src="https://img.shields.io/badge/Hackathon_Winner-2025-FFD700?style=flat-square&labelColor=0D1117" alt="Hackathon winner"/></p>
+      <p align="center"><img src="https://img.shields.io/badge/Hackathon_Winner-2025-B45309?style=flat-square&labelColor=0D1117" alt="Hackathon winner"/></p>
       <ul>
         <li>Multimodal routes across bus, train and metro</li>
         <li>Optimised by travel time and fare</li>
@@ -138,7 +138,7 @@ Building websites and mobile apps for clients, plus ongoing maintenance and tech
         <li>Interactive Leaflet map</li>
       </ul>
       <p align="center"><img src="https://skillicons.dev/icons?i=react,py,flask" height="36" alt="React, Python, Flask"/></p>
-      <p align="center"><a href="https://multimodetravelmumbai.netlify.app/"><img src="https://img.shields.io/badge/Live_Demo-00F7FF?style=for-the-badge&logo=netlify&logoColor=black" alt="Live demo"/></a></p>
+      <p align="center"><a href="https://multimodetravelmumbai.netlify.app/"><img src="https://img.shields.io/badge/Live_Demo-0E7490?style=for-the-badge&logo=netlify&logoColor=white" alt="Live demo"/></a></p>
     </td>
     <td width="33%" valign="top">
       <h3 align="center">📈 StockEst</h3>
@@ -156,7 +156,7 @@ Building websites and mobile apps for clients, plus ongoing maintenance and tech
     <td width="33%" valign="top">
       <h3 align="center">🏥 DoctorMap</h3>
       <p align="center"><i>Doctor discovery & appointments</i></p>
-      <p align="center"><img src="https://img.shields.io/badge/Full_Stack-MERN-47A248?style=flat-square&labelColor=0D1117" alt="MERN"/></p>
+      <p align="center"><img src="https://img.shields.io/badge/Full_Stack-MERN-15803D?style=flat-square&labelColor=0D1117" alt="MERN"/></p>
       <ul>
         <li>Location-based doctor search</li>
         <li>Doctor & patient auth with JWT</li>
@@ -164,7 +164,7 @@ Building websites and mobile apps for clients, plus ongoing maintenance and tech
         <li>Interactive map search</li>
       </ul>
       <p align="center"><img src="https://skillicons.dev/icons?i=mongodb,express,react,nodejs" height="36" alt="MERN"/></p>
-      <p align="center"><a href="https://doctormap.netlify.app/"><img src="https://img.shields.io/badge/Live_Demo-00F7FF?style=for-the-badge&logo=netlify&logoColor=black" alt="Live demo"/></a></p>
+      <p align="center"><a href="https://doctormap.netlify.app/"><img src="https://img.shields.io/badge/Live_Demo-0E7490?style=for-the-badge&logo=netlify&logoColor=white" alt="Live demo"/></a></p>
     </td>
   </tr>
 </table>
@@ -174,24 +174,16 @@ Building websites and mobile apps for clients, plus ongoing maintenance and tech
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=RAHULJADHAV-07&show_icons=true&include_all_commits=true&rank_icon=github&hide_border=true&bg_color=0D1117&title_color=00F7FF&icon_color=7B2FF7&text_color=C9D1D9" alt="GitHub stats"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RAHULJADHAV-07&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=00F7FF&text_color=C9D1D9" alt="Top languages"/>
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=RAHULJADHAV-07&theme=tokyonight" alt="Profile details and contribution graph"/>
+</p>
+
+<p align="center">
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=RAHULJADHAV-07&theme=tokyonight" alt="GitHub stats"/>
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=RAHULJADHAV-07&theme=tokyonight" alt="Most committed languages"/>
 </p>
 
 <p align="center">
   <img height="170" src="https://streak-stats.demolab.com?user=RAHULJADHAV-07&hide_border=true&background=0D1117&ring=00F7FF&fire=7B2FF7&currStreakLabel=00F7FF&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E&stroke=30363D" alt="GitHub streak"/>
-</p>
-
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=RAHULJADHAV-07&bg_color=0D1117&color=00F7FF&line=7B2FF7&point=FFFFFF&area=true&area_color=7B2FF7&hide_border=true" alt="Contribution graph"/>
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RAHULJADHAV-07/RAHULJADHAV-07/output/github-snake-dark.svg"/>
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/RAHULJADHAV-07/RAHULJADHAV-07/output/github-snake.svg"/>
-    <img alt="Contribution snake" src="https://raw.githubusercontent.com/RAHULJADHAV-07/RAHULJADHAV-07/output/github-snake.svg"/>
-  </picture>
 </p>
 
 ---
